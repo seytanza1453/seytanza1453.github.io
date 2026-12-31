@@ -1,0 +1,15 @@
+# Oyunla Öğren
+
+> KPSS, ehliyet ve dil çalışmasını oyuna çeviren bağımsız Android uygulamaları ve ücretsiz soru sayfaları.
+
+## Uygulamalar
+- [KPSS 2027 Soru Oyunu](https://seytanza1453.github.io/kpss/): KPSS genel yetenek ve genel kültür sorularını düşman yenerek çözdüğün Android oyunu. Google Play: https://play.google.com/store/apps/details?id=com.kpsswar.app
+- [Ehliyet Soruları Oyunu](https://seytanza1453.github.io/ehliyet/): Ehliyet sınavı sorularını ve trafik levhalarını macera oyunu içinde çalıştıran Android uygulaması. Google Play: https://play.google.com/store/apps/details?id=com.roo.ehliyetdestani
+- [Legend of Language: Dil Öğren](https://seytanza1453.github.io/dil/): Kelime ve cümle sorularını cevaplayarak savaştığın, 24 dil öğrenebileceğin Android oyunu. Google Play: https://play.google.com/store/apps/details?id=com.kaderinisecdilinisavastir
+
+## Ücretsiz kaynaklar
+- [Trafik levhaları ve anlamları](https://seytanza1453.github.io/ehliyet/trafik-levhalari/): resimli 123 levha
+- [Ehliyet soruları](https://seytanza1453.github.io/ehliyet/sorular/)
+- [KPSS soruları](https://seytanza1453.github.io/kpss/sorular/)
+
+İndirme ücretsizdir; reklam ve isteğe bağlı satın alma vardır. Resmî kurumlarla bağlantı yoktur.

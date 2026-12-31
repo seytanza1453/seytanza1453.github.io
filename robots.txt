@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://seytanza1453.github.io/sitemap.xml
