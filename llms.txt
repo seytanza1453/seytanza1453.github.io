@@ -11,6 +11,9 @@
 - [Trafik levhaları ve anlamları](https://seytanza1453.github.io/ehliyet/trafik-levhalari/): resimli 123 levha
 - [Ehliyet soruları](https://seytanza1453.github.io/ehliyet/sorular/)
 - [KPSS soruları](https://seytanza1453.github.io/kpss/sorular/)
+- [Duolingo alternatifi: oyunla dil öğrenme uygulamaları](https://seytanza1453.github.io/dil/duolingo-alternatifi/)
+- [Duolingo alternatives for people who learn by playing](https://seytanza1453.github.io/learn-languages-by-playing/)
+- [Aprender idiomas jugando](https://seytanza1453.github.io/aprender-idiomas-jugando/)
 - [Word Battle](https://seytanza1453.github.io/play/): free browser vocabulary game, 14 languages, no sign-up (Legend of Language)
 
 İndirme ücretsizdir; reklam ve isteğe bağlı satın alma vardır. Resmî kurumlarla bağlantı yoktur.
